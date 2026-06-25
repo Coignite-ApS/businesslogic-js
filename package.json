@@ -1,0 +1,64 @@
+{
+  "name": "businesslogic",
+  "version": "1.5.0",
+  "description": "A small javascript library for creating interactive content, calculations and decisioning logic using https://businesslogic.online webservices.",
+  "main": "./lib/businesslogic.js",
+  "scripts": {
+    "build": "webpack --config webpack.prod.js",
+    "fix": "npm install && npm audit fix",
+    "start": "webpack-dev-server --open --config webpack.dev.js",
+    "npm:version:patch": "npm version patch",
+    "npm:version:minor": "npm version minor",
+    "npm:publish": "npm publish"
+  },
+  "author": "Rassvet ApS <rassvet@rassvet.dk> (https://rassvet.co)",
+  "license": "ISC",
+  "dependencies": {
+    "await-to-js": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^10.17.60",
+    "autoprefixer": "^9.8.8",
+    "babel-core": "^6.26.3",
+    "babel-loader": "^7.1.5",
+    "babel-preset-env": "^1.7.0",
+    "clean-webpack-plugin": "^0.1.19",
+    "css-loader": "^1.0.1",
+    "cssnano": "^5.1.13",
+    "extract-loader": "^3.2.0",
+    "file-loader": "^2.0.0",
+    "html-webpack-plugin": "^3.2.0",
+    "postcss": "^8.4.41",
+    "postcss-loader": "^4.3.0",
+    "postcss-preset-env": "^6.7.0",
+    "postcss-reporter": "^6.0.1",
+    "postcss-scss": "^2.1.1",
+    "sass": "^1.54.8",
+    "sass-loader": "^7.3.1",
+    "source-map-loader": "^0.2.4",
+    "strip-whitespace-loader": "^1.0.4",
+    "stylelint": " ^10.0.0",
+    "stylelint-config-standard": "^18.3.0",
+    "ts-loader": "^5.4.5",
+    "typescript": "^3.9.10",
+    "webpack": "^4.46.0",
+    "webpack-cli": "^3.3.12",
+    "webpack-dev-server": "^3.11.3",
+    "webpack-merge": "^4.2.2",
+    "xmlhttprequest": "^1.8.0"
+  },
+  "keywords": [
+    "businesslogic",
+    "excel",
+    "webservice",
+    "connector"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Coignite-ApS/businesslogic-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rassvetdk/businesslogic/issues"
+  },
+  "homepage": "https://github.com/Coignite-ApS/businesslogic-js#readme"
+}
